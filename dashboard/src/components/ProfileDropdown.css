@@ -1,0 +1,75 @@
+.profile-popup {
+  position: absolute;
+  right: 0;
+  top: 60px;
+  width: 260px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  padding: 12px;
+  z-index: 1000;
+}
+
+.profile-header {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+}
+
+.profile-header p {
+  font-size: 12px;
+  color: #666;
+  margin: 2px 0 0;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #ff5722;
+  cursor: pointer;
+  padding: 6px 0;
+  text-align: left;
+  width: 100%;
+}
+
+.password-form input {
+  width: 100%;
+  margin-top: 6px;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.password-form button {
+  margin-top: 8px;
+  width: 100%;
+  padding: 6px;
+  background: #ff5722;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.logout-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 6px;
+  background: #e53935;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.success {
+  color: green;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+}
